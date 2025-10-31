@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(36, 73, 121);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Estrutura principal da Pokébola */
+.pokebola {
+    background-color: red;
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+/* Metade superior vermelha */
+.pokebola::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  background-color: rgb(255, 255, 255);
+  bottom: 0;
+  left: 0;
+}
+
+/* Metade inferior branca */
+.pokebola::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 50%;
+  background-color: white;
+  bottom: 0;
+  left: 0;
+}
+
+/* Faixa preta central */
+.faixa {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 100%;
+  height: 15px;
+  background-color: black;
+  z-index: 1;
+}
+
+/* Centro (anel preto) */
+.centro {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  background-color: white;
+  border: 5px solid black;
+  border-radius: 50%;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Botão interno branco */
+.botao {
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border: 5px solid black;
+  border-radius: 50%;
+}
